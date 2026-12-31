@@ -1,0 +1,7 @@
+{
+  "name": "Comalo",
+  "description": "Hot off the comal. Authentic Mexican street food ordering app with custom brand themes, rewards, and adaptive design.",
+  "requestCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
